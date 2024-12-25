@@ -16,7 +16,7 @@ Mas se tiver de criar uma nova chave use o comando ssh-keygen no linux
 
 Colar a chave publica nos campos de Autenticação e Assinatura nas configurações do usuário.
 
-1. Clonar o repo. 
+1. Clonar o repositório. 
 
 `git clone ssh://git@github.com/LibreOffice/LOGuidesBR `
 
