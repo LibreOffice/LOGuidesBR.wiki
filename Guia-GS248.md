@@ -1,7 +1,7 @@
 * GS248 Doc mestre - Olivier (entregue)
 * GS24800 - Prefácio - Olivier (entregue)
 * GS24801 - Túlio
-* GS24802
+* GS24802 - Timothy Jr.
 * GS24803
 * GS24804
 * GS24805
