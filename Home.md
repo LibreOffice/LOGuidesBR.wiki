@@ -74,7 +74,7 @@ No canto superior direito clique no ícone do perfil e vá em Settings ou Config
 Na aba lateral esquerda clique em SSH and GPG Keys
 
 Agora clique em New SSH Key e aparecerá a tela abaixo:
-
+![New Key SSH](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/new_key_ssh.png)
 
 Agora exiba o conteúdo da chave pública e copie para inserir no GitHub
 
