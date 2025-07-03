@@ -22,6 +22,27 @@ Abra o terminal e insira o seguinte comando para criar a chave SSH
 
 `# ssh-keygen -t ed25519 -C "seu_email@dominio.com"  `
 
+Para sistemas antigos que não suportam a criação de chaves ED25519, poderá executar o seguinte comando:
+
+`# ssh-keygen -t rsa -b 4096 -C "seu_email@dominio.com"`
+
+Durante a criação da chave será solicitada uma senha, se preferir pode deixar em branco para facilitar a sincronização e não ter que ficar constantemente digitando a senha.
+
+A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o seguinte comando e liste os arquivos:
+
+```bash
+# cd ~/.ssh
+# ls
+# id_ed25519  id_ed25519.pub
+```
+
+Você verá que foram criados 2 arquivos, sendo um destes a chave privada (id_ed25519) e o outro a chave pública (id_ed25519.pub)
+
+
+
+
+
+
 Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
 
 
