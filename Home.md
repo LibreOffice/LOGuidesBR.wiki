@@ -16,15 +16,14 @@ Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distrib
 
 #### Windows
 
-Após a instalação do software, abra o terminal do Git Bash
+Após a instalação do software, abra o terminal do GitBash
 
 ![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
 
 ![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/Git-Bash-Windows.png)
 
-O terminal é opcional, mas é bastante recomendado para uma experiência mais agradável. Ainda será possível utilizar o CMD (terminal padrão do Windows) ou o PowerShell (terminal mais atualizado do Windows e que aceita vários comandos em comum com os terminais Linux), mas ao instalar o Git ele disponibiliza outro terminal, o GitBash.
 
-É possível acessar a pasta do projeto de duas principais maneiras, abrindo o programa GitBash e navegando até a pasta pelo próprio terminal ou abrindo o Windows Explorer, navegando até a pasta do projeto e clicando com o botão direito e abrindo a opção `Open GitBash here`, se a opção não estiver disponível, deve haver uma que mostre `Mostrar mais opções`, como na imagem abaixo.
+
 
 ![imagem do windows explorer com opções padrão do botão direto do mouse](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/ExploradordeArquivos.png)
 
