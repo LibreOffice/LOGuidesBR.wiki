@@ -85,7 +85,7 @@ Agora abra o OmegaT clique em Projeto e selecione a opção **Baixar projetos em
 
 ![clone files github](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/clone_files_github_omegat.png)
 
-Insira no campo URL do repositório: ssh://git@github.com/LibreOffice/LOGuidesBR
+Insira no campo URL do repositório: git@github.com:LibreOffice/LOGuidesBR.git
 
 Defina um local onde serão baixados os arquivos localmente e clique em ok.
 
