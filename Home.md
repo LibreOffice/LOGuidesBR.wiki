@@ -19,6 +19,7 @@ Agora temos que criar as chaves SSH, para possibilitar a sincronização do repo
 
 ### GNU/Linux
 Abra o terminal e insira o seguinte comando para criar a chave SSH
+
 `# ssh-keygen -t ed25519 -C "seu_email@dominio.com"  `
 
 Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
