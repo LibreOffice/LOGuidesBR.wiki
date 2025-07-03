@@ -20,7 +20,7 @@ Após a instalação do software, abra o terminal do Git Bash
 
 ![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
 
-
+![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/Git-Bash-Windows.png)
 
 O terminal é opcional, mas é bastante recomendado para uma experiência mais agradável. Ainda será possível utilizar o CMD (terminal padrão do Windows) ou o PowerShell (terminal mais atualizado do Windows e que aceita vários comandos em comum com os terminais Linux), mas ao instalar o Git ele disponibiliza outro terminal, o GitBash.
 
