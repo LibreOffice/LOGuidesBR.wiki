@@ -27,7 +27,7 @@ Após a instalação do software, abra o terminal do GitBash
 
 ![imagem do windows explorer com opções padrão do botão direto do mouse](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/ExploradordeArquivos.png)
 
-Uma alternativa mais simples de usar é instalar o programa [Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=pt-BR&gl=BR) do próprio Windows, que permite a utilização de todos os programas de terminal instalados no computador.
+
 
 ### Chave SSH
 
