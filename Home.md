@@ -83,29 +83,15 @@ Escreva um nome para a chave e insira todo o conteúdo da chave pública que foi
 ## OMEGAT
 Agora abra o OmegaT clique em Projeto e selecione a opção **Baixar projetos em equipe**.
 
+![clone files github](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/clone_files_github_omegat.png)
 
-URL: ssh://git@github.com/LibreOffice/LOGuidesBR
+Insira no campo URL do repositório: ssh://git@github.com/LibreOffice/LOGuidesBR
 
-Se for pedida a chave SSH, informe a senha de sua chave privada.
+Defina um local onde serão baixados os arquivos localmente e clique em ok.
 
-Pasta de destino: o OmegaT sugere uma pasta de nome `LOGuidesBR` na pasta raiz ($HOME) de seu usuário local. Pode ser colocada em `$HOME/Documentos` .
+Espere baixar os arquivos e pronto, agora os arquivos do GitHub e a pasta no OmegaT estão sincronizados.
+
 
 ## Considerações
 
-No OmegaT, o processo de baixar e subir or arquivos para o github é transparente. As mudanças (push) são atualizadas automaticamente.
-
-O emprego de https:// exige usuário e senha de acesso ao github, porém o github não dá acesso a um terminal. Evite https e use o ssh://
-
-
-
-
-Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
-
-
-
-### OmegaT
-Para tradução do arquivos utlizando o Omegaserá necessário cria
-
-
-Para para 
-
+No OmegaT, o processo de baixar e subir os arquivos para o GitHub é transparente. As mudanças (push) são atualizadas automaticamente.
