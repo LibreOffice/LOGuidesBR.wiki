@@ -17,7 +17,7 @@ Acesse o site do [GIT](https://git-scm.com/) e faça o [download](https://git-sc
 ### Chave SSH
 Agora temos que criar as chaves SSH, para possibilitar a sincronização do repositório com o GitHub, para sincronização dos arquivos de tradução.
 
-### GNU/Linux
+#### GNU/Linux
 Abra o terminal e insira o seguinte comando para criar a chave SSH
 
 `# ssh-keygen -t ed25519 -C "seu_email@dominio.com"  `
@@ -26,7 +26,7 @@ Para sistemas antigos que não suportam a criação de chaves ED25519, poderá e
 
 `# ssh-keygen -t rsa -b 4096 -C "seu_email@dominio.com"`
 
-Durante a criação da chave será solicitada uma senha, se preferir pode deixar em branco para facilitar a sincronização e não ter que ficar constantemente digitando a senha.
+Durante a criação da chave será solicitada uma senha para a chave SSH.
 
 A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o seguinte comando e liste os arquivos:
 
@@ -38,22 +38,6 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 
 Você verá que foram criados 2 arquivos, sendo um destes a chave privada (id_ed25519) e o outro a chave pública (id_ed25519.pub)
 
-
-
-
-
-
-Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
-
-
-
-### OmegaT
-Para tradução do arquivos utlizando o Omegaserá necessário cria
-
-
-Para para 
-
-
 #### Windows
 
 Após a instalação do software, abra o terminal do Git Bash
@@ -62,27 +46,45 @@ Após a instalação do software, abra o terminal do Git Bash
 
 ![Terminal Git Bash](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/Git-Bash-Windows.png)
 
-
 ![Git Bash Right Buttom](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/git-bash-here-right-click.png)
 
+No terminal do Git Bash digite o seguinte comando:
+
+`# ssh-keygen -t ed25519 -C "seu_email@dominio.com"  `
+
+Para sistemas antigos que não suportam a criação de chaves ED25519, poderá executar o seguinte comando:
+
+`# ssh-keygen -t rsa -b 4096 -C "seu_email@dominio.com"`
+
+Durante a criação da chave será solicitada uma senha para a chave SSH.
+
+A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o seguinte comando e liste os arquivos:
+
+```bash
+# cd $HOME/.ssh
+# dir
+# id_ed25519  id_ed25519.pub
+
+### GitHub
+Agora abra o navegador e faça login no site [GitHub](https://github.com/)
 
 
-### Chave SSH
 
-1. Se não tiver uma chave ssh de sua preferencia, crie uma chave seguindo as instruções em 
+Agora exiba o conteúdo da chave pública e copie para inserir no GitHub
 
-`https://www.ssh.com/academy/ssh/keygen#choosing-an-algorithm-and-key-size`
+```bash
+# cat id_ed25519.pub
+```
 
-Nota: As chaves SSH estão armazenadas na pasta `$HOME/.ssh` . De preferẽncia, não use outra pasta, a menos de uma necessidade absoluta.
+Copie todo o conteúdo da chave pública para que seja inserido no GitHub
 
-1. Carregue chave publica SSH no github. Ver `https://github.com/settings/keys` no seu login do github. Pode ser copiando e colando o texto da cave pública. Cole em
+Agora abra o navegador e faça login no site https://github.com/
 
-* Authentication keys
+No canto superior direito clique no ícone do perfil e vá em Settings ou Configurações.
 
-* Signing key.
+Na aba lateral esquerda clique em SSH and GPG Keys
 
-Pode ser a mesma chave pública para as duas operações. Usei id_ed25519 que eu ja tinha para o gerrit.libreoffice.org. 
-
+Agora clique em New SSH Key e aparecerá a tela abaixo:
 ## Clonar o repositório. 
 
 ### Clonar manualmente
@@ -112,4 +114,17 @@ Pasta de destino: o OmegaT sugere uma pasta de nome `LOGuidesBR` na pasta raiz (
 No OmegaT, o processo de baixar e subir or arquivos para o github é transparente. As mudanças (push) são atualizadas automaticamente.
 
 O emprego de https:// exige usuário e senha de acesso ao github, porém o github não dá acesso a um terminal. Evite https e use o ssh://
+
+
+
+
+Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
+
+
+
+### OmegaT
+Para tradução do arquivos utlizando o Omegaserá necessário cria
+
+
+Para para 
 
