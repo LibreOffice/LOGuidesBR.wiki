@@ -2,7 +2,7 @@
 
 ## Pré-requisitos
 
-### Git
+## GIT
 
 #### GNU/Linux
 
@@ -66,7 +66,7 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 # id_ed25519  id_ed25519.pub
 ```
 
-### GitHub
+## GITHUB
 Agora abra o navegador e faça login no site [GitHub](https://github.com/)
 
 No canto superior direito clique no ícone do perfil e vá em Settings ou Configurações.
