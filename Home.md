@@ -6,15 +6,12 @@
 
 #### Windows
 
-Instalar o Git no Windows tem vários métodos, escolha o de sua preferência
+Acesse o site do [GIT](https://git-scm.com/downloads/win) e faça o download do software.
 
-De acordo com a [página oficial](https://git-scm.com/downloads/win), há versão para [32 bits](https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-32-bit.exe), [64 bits](https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe) e com o [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget), usando o comando `winget install --id Git.Git -e --source winget`.
 
-Se não tem certeza qual utilizar, o mais provável é que a versão em 64 bits seja a correta.
+#### GNU/Linux
 
-#### Linux
-
-É bastante provável que o git já esteja instalado ou que você saiba como fazer isso.
+Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no site do [GIT] (https://git-scm.com/downloads/linux) 
 
 ### Terminal
 
