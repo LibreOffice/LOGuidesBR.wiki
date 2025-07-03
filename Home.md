@@ -11,15 +11,14 @@ Acesse o site do [GIT](https://git-scm.com/) e faça o [download](https://git-sc
 
 #### GNU/Linux
 
-Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no [site](https://git-scm.com/downloads/linux) 
+Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no [site](https://git-scm.com/downloads/linux)
 
-### Terminal
 
 #### Windows
 
 Após a instalação do software, abra o terminal do gitbash
 
-
+![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
 
 
 
