@@ -70,7 +70,9 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 Agora abra o navegador e faça login no site [GitHub](https://github.com/)
 
 No canto superior direito clique no ícone do perfil e vá em Settings ou Configurações.
+
 Na aba lateral esquerda clique em SSH and GPG Keys
+
 Agora clique em New SSH Key e aparecerá a tela abaixo:
 
 
