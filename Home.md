@@ -16,7 +16,7 @@ Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distrib
 
 #### Windows
 
-Após a instalação do software, abra o terminal do gitbash
+Após a instalação do software, abra o terminal do Git Bash
 
 ![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
 
