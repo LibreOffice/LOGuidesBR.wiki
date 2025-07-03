@@ -6,16 +6,22 @@
 
 #### Windows
 
-Acesse o site do [GIT](https://git-scm.com/downloads/win) e faça o download do software.
+Acesse o site do [GIT](https://git-scm.com/) e faça o [download](https://git-scm.com/downloads/win) do software.
 
 
 #### GNU/Linux
 
-Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no site do [GIT](https://git-scm.com/downloads/linux) 
+Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no [site](https://git-scm.com/downloads/linux) 
 
 ### Terminal
 
 #### Windows
+
+Após a instalação do software, abra o terminal do gitbash
+
+
+
+
 
 O terminal é opcional, mas é bastante recomendado para uma experiência mais agradável. Ainda será possível utilizar o CMD (terminal padrão do Windows) ou o PowerShell (terminal mais atualizado do Windows e que aceita vários comandos em comum com os terminais Linux), mas ao instalar o Git ele disponibiliza outro terminal, o GitBash.
 
