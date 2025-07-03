@@ -64,6 +64,7 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 # cd $HOME/.ssh
 # dir
 # id_ed25519  id_ed25519.pub
+```
 
 ### GitHub
 Agora abra o navegador e faça login no site [GitHub](https://github.com/)
