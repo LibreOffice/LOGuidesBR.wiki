@@ -77,38 +77,12 @@ Agora clique em New SSH Key e aparecerá a tela abaixo:
 
 ![New Key SSH](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/new_key_ssh.png)
 
-Agora exiba o conteúdo da chave pública e copie para inserir no GitHub
+Escreva um nome para a chave e insira todo o conteúdo da chave pública que foi criada no terminal no campo Key e clique em Add SSH Key.
 
-```bash
-# cat id_ed25519.pub
-```
 
-Copie todo o conteúdo da chave pública para que seja inserido no GitHub
+## OMEGAT
+Agora abra o OmegaT clique em Projeto e selecione a opção **Baixar projetos em equipe**.
 
-Agora abra o navegador e faça login no site https://github.com/
-
-No canto superior direito clique no ícone do perfil e vá em Settings ou Configurações.
-
-Na aba lateral esquerda clique em SSH and GPG Keys
-
-Agora clique em New SSH Key e aparecerá a tela abaixo:
-## Clonar o repositório. 
-
-### Clonar manualmente
-
-Clone o repositório numa pasta de trabalho. Por exemplo, `$HOME/Documentos`. Navegue até a pasta e comande
-
-`git clone ssh://git@github.com/LibreOffice/LOGuidesBR `
-
-A clonagem cria uma pasta de nome `LOGuidesBR` na pasta de trabalho (por exemplo, `$HOME/Documentos` )
-
-Nota: **NÃO** clone o repositório com https://.  Use sempre o ssh:// . 
-
-Se for pedida a chave SSH, informe a senha de sua chave privada.
-
-### Clonar no OmegaT
-
-No OmegaT, abra o projeto de equipe. Preencha os campos da autenticação:
 
 URL: ssh://git@github.com/LibreOffice/LOGuidesBR
 
