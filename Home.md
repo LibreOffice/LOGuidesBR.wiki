@@ -4,11 +4,6 @@
 
 ### Git
 
-#### Windows
-
-Acesse o site do [GIT](https://git-scm.com/) e faça o [download](https://git-scm.com/downloads/win) do software.
-
-
 #### GNU/Linux
 
 Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no [site](https://git-scm.com/downloads/linux)
@@ -16,16 +11,37 @@ Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distrib
 
 #### Windows
 
-Após a instalação do software, abra o terminal do GitBash
-
-![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
-
-![](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/Git-Bash-Windows.png)
+Acesse o site do [GIT](https://git-scm.com/) e faça o [download](https://git-scm.com/downloads/win) do software.
 
 
+### Chave SSH
+Agora temos que criar as chaves SSH, para possibilitar a sincronização do repositório com o GitHub, para sincronização dos arquivos de tradução.
+
+### GNU/Linux
+Abra o terminal e insira o seguinte comando para criar a chave SSH
+`# ssh-keygen -t ed25519 -C "seu_email@dominio.com"  `
+
+Para tradução do arquivos utilizando o [OmegaT](https://omegat.org/) será necessário cria
 
 
-![imagem do windows explorer com opções padrão do botão direto do mouse](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/ExploradordeArquivos.png)
+
+### OmegaT
+Para tradução do arquivos utlizando o Omegaserá necessário cria
+
+
+Para para 
+
+
+#### Windows
+
+Após a instalação do software, abra o terminal do Git Bash
+
+![Open Git Bash](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/open_gitbash_windows.png)
+
+![Terminal Git Bash](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/Git-Bash-Windows.png)
+
+
+![Git Bash Right Buttom](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/git-bash-here-right-click.png)
 
 
 
