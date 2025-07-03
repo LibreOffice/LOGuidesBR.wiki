@@ -11,7 +11,7 @@ Acesse o site do [GIT](https://git-scm.com/downloads/win) e faça o download do 
 
 #### GNU/Linux
 
-Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no site do [GIT] (https://git-scm.com/downloads/linux) 
+Em sistemas GNU/Linux você pode utilizar o instalador de pacotes da sua distribuição, conforme instruções contidas no site do [GIT](https://git-scm.com/downloads/linux) 
 
 ### Terminal
 
