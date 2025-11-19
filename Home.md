@@ -66,8 +66,7 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 # id_ed25519  id_ed25519.pub
 ```
 Visualize o conteúdo da chave pública gerada
-![alt](url)
-
+![Read Key SSH](https://github.com/LibreOffice/LOGuidesBR/blob/master/img/read_key_windows.jpeg)
 
 ## GITHUB
 Agora abra o navegador e faça login no site [GitHub](https://github.com/)
