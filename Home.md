@@ -65,6 +65,9 @@ A chave SSH será criada na pasta ~/.ssh/, agora navegue até a pasta com o segu
 # dir
 # id_ed25519  id_ed25519.pub
 ```
+Visualize o conteúdo da chave pública gerada
+![alt](url)
+
 
 ## GITHUB
 Agora abra o navegador e faça login no site [GitHub](https://github.com/)
